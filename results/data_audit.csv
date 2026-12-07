@@ -1,0 +1,9 @@
+"metric","value"
+"raw_records",166425
+"duplicate_ids",0
+"empty_deleted_removed",836
+"eligible_records",165589
+"empty_after_word_cleaning",4364
+"alphabetic_tokens_before_stopwords",8522080
+"cleaned_tokens",3500264
+"vocabulary",77941

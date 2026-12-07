@@ -1,0 +1,29 @@
+{
+  "scope": "All R-exported cleaned word tokens; counting check only, shared preprocessing",
+  "all_word_counts_match": true,
+  "cleaned_tokens": 3500264,
+  "vocabulary": 77941,
+  "source_sha256": "bc8d1e96477ff989e3fa80053fb7ae8cf2ed5ba448a88251832a57502ec3c9a5",
+  "top_five": [
+    [
+      "ai",
+      53460
+    ],
+    [
+      "model",
+      37087
+    ],
+    [
+      "models",
+      31849
+    ],
+    [
+      "people",
+      17422
+    ],
+    [
+      "time",
+      15420
+    ]
+  ]
+}
