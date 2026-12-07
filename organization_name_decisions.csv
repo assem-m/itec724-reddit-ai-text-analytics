@@ -1,0 +1,44 @@
+text,organization,decision,reason
+OpenAI,OpenAI,keep,Company name
+OPENAI,OpenAI,keep,Case variant of OpenAI
+OpenAi,OpenAI,keep,Case variant of OpenAI
+Openai,OpenAI,keep,Case variant of OpenAI
+openAI,OpenAI,keep,Case variant of OpenAI
+openAi,OpenAI,keep,Case variant of OpenAI
+AMD,AMD,keep,Company or company brand in sampled hardware contexts
+Microsoft,Microsoft,keep,Company name
+microsoft,Microsoft,keep,Case variant of Microsoft
+Apple,Apple,keep,Company or company brand in sampled product contexts
+apple,Apple,keep,Case variant of Apple in sampled contexts
+ApPlE,Apple,keep,Stylized case variant used with Apple silicon
+Meta,Meta,keep,Company name in sampled contexts
+META,Meta,keep,Company name or ticker in sampled contexts
+meta,Meta,keep,Case variant of Meta in sampled contexts
+Intel,Intel,keep,Company or company brand in sampled hardware contexts
+INTEL,Intel,keep,Case variant of Intel
+intel,Intel,keep,Case variant of Intel in sampled hardware contexts
+Amazon,Amazon,keep,Company or company brand in sampled service contexts
+AMAZON,Amazon,keep,Case variant of Amazon
+amazon,Amazon,keep,Case variant of Amazon
+NVIDIA,NVIDIA,keep,Company or company brand in sampled hardware contexts
+NVidia,NVIDIA,keep,Case variant of NVIDIA
+Nvidia,NVIDIA,keep,Case variant of NVIDIA
+nVidia,NVIDIA,keep,Case variant of NVIDIA
+nvidia,NVIDIA,keep,Case variant of NVIDIA
+AI,,exclude,General technology term
+LLM,,exclude,General technology term
+GPU,,exclude,Hardware term
+GPT,,exclude,Model family or architecture
+Gemini,,exclude,Model or product name
+Claude,,exclude,Model or product name
+CUDA,,exclude,Compute platform
+Google,,exclude,Mixed company and search or product uses
+google,,exclude,Mixed company and search or product uses
+GOOGLE,,exclude,Grouped with the unresolved Google label
+Ollama,,exclude,Predominantly software or runtime references in the sample
+Mistral,,exclude,Mixed company and model uses
+OpenRouter,,exclude,Sample predominantly refers to the platform
+MIT,,exclude,Mixed institution and license uses
+GitHub,,exclude,Mixed website and organization uses
+Discord,,exclude,Sample predominantly refers to the platform
+EU,,exclude,Mixed institution and region uses
